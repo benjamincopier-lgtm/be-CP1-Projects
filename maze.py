@@ -16,6 +16,7 @@ turtle.right(90)
 turtle.forward(160)
 turtle.right(90)
 turtle.forward(160)
+#the two functions are for making walls
 def crack(y_cord,x_cord,random_wall):
     turtle.speed(0)
     turtle.penup()
@@ -26,10 +27,14 @@ def crack(y_cord,x_cord,random_wall):
         turtle.forward(20)
         turtle.left(180)
         turtle.forward(20)
-
-        
-
-
+def crlack(y_cord,x_cord,random_wall):
+    turtle.speed(0)
+    turtle.penup()
+    if random_wall!=1:
+        turtle.goto(x_cord,y_cord)
+        turtle.pendown()
+        turtle.left(90)
+        turtle.forward(20)
 i=100
 c=-60
 while c <=80:
@@ -39,21 +44,70 @@ while c <=80:
         i=100
         c+=20
     crack(i,c,veno)
-turtle.penup()
-turtle.goto(40,100)
-turtle.pendown()
-turtle.pencolor("white")
-turtle.right(90)
-turtle.forward(20)
-turtle.left(180)
-turtle.forward(30)
-turtle.left(90)
-turtle.forward(40)
-turtle.right(90)
-turtle.forward(40)
-turtle.right(90)
-turtle.forward(40)
-turtle.right(90)
-turtle.forward(20)
+c=100
+i=-60
+while i <=80:
+    veno=random.randint(0,6)
+    c-=20
+    if c<=-60:
+        c=100
+        i+=20
+    crlack(i,c,veno)
+#the next few lines erase any useless outside of the box lines
+x=turtle.Turtle()
+x.hideturtle()
+x.penup()
+x.goto(-80,-80)
+x.pensize(35)
+x.pendown()
+x.pencolor("white")
+x.forward(200)
+x.left(90)
+x.forward(200)
+x.left(90)
+x.forward(200)
+x.left(90)
+x.forward(200)
+i=100
+c=-60
+t=turtle.Turtle()
+t.penup()
+t.hideturtle()
+t.pensize(10)
+t.goto(40,100)
+t.pendown()
+t.pencolor("green")
+t.speed(0)
+t.left(90)
+t.forward(10)
+t.right(180)
+t.forward(10)
+t.pencolor("white")
+t.forward(10)
+t.left(90)
+t.forward(20)
+t.right(90)
+t.forward(40)
+t.right(90)
+t.forward(40)
+t.right(90)
+t.forward(40)
+t.left(90)
+t.forward(20)
+t.left(90)
+t.forward(40)
+t.right(90)
+t.forward(40)
+t.left(90)
+t.forward(40)
+t.left(90)
+t.forward(40)
+t.right(90)
+t.forward(40)
+t.left(90)
+t.forward(60)
+t.right(90)
+t.forward(40)
+t.left(180)
 
 turtle.exitonclick()
