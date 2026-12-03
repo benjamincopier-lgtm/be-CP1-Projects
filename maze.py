@@ -1,9 +1,9 @@
 #Benjamin copier maze gen
 import turtle
 import random
-import time
+for v in
+turtle.tracer(0)
 turtle.hideturtle()
-turtle.pen
 turtle.pensize(10)
 turtle.penup()
 turtle.goto(-60,-60)
@@ -17,7 +17,7 @@ turtle.forward(160)
 turtle.right(90)
 turtle.forward(160)
 #the two functions are for making walls
-def crack(y_cord,x_cord,random_wall):
+def floor_maker(y_cord,x_cord,random_wall):
     turtle.speed(0)
     turtle.penup()
     if random_wall!=1:
@@ -27,7 +27,7 @@ def crack(y_cord,x_cord,random_wall):
         turtle.forward(20)
         turtle.left(180)
         turtle.forward(20)
-def crlack(y_cord,x_cord,random_wall):
+def wall_maker(y_cord,x_cord,random_wall):
     turtle.speed(0)
     turtle.penup()
     if random_wall!=1:
@@ -38,21 +38,21 @@ def crlack(y_cord,x_cord,random_wall):
 i=100
 c=-60
 while c <=80:
-    veno=random.randint(0,6)
+    veno=random.randint(0,4)
     i-=20
     if i<=-60:
         i=100
         c+=20
-    crack(i,c,veno)
+    floor_maker(i,c,veno)
 c=100
 i=-60
 while i <=80:
-    veno=random.randint(0,6)
+    veno=random.randint(0,7)
     c-=20
     if c<=-60:
         c=100
         i+=20
-    crlack(i,c,veno)
+    wall_maker(i,c,veno)
 #the next few lines erase any useless outside of the box lines
 x=turtle.Turtle()
 x.hideturtle()
@@ -79,9 +79,9 @@ t.pendown()
 t.pencolor("green")
 t.speed(0)
 t.left(90)
-t.forward(10)
+t.forward(4)
 t.right(180)
-t.forward(10)
+t.forward(4)
 t.pencolor("white")
 t.forward(10)
 t.left(90)
@@ -107,7 +107,13 @@ t.forward(40)
 t.left(90)
 t.forward(60)
 t.right(90)
-t.forward(40)
+t.forward(30)
 t.left(180)
-
+t.pencolor("red")
+t.speed(0)
+t.left(90)
+t.forward(4)
+t.right(180)
+t.forward(4)
+turtle.update()
 turtle.exitonclick()
