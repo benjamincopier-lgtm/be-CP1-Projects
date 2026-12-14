@@ -4,6 +4,7 @@ import random
 fat=40
 cheese=40
 fat_attack=6
+crowbar=False
 def player( player_attack,fat_chance,health):
     fh=random.randint(1,20)
     if health>=0:
@@ -34,6 +35,22 @@ print(stan)
 while True:
 
     stan.lower().strip( )
+    if stan=="oil" and crowbar==True:
+        while True:
+            try:
+                slap=input()
+            except:
+                print("not a number")
+            else:
+    elif stan=="oil" and crowbar==False
+        while True:
+            try:
+                slap=input()
+                if slap==pry:
+                    print("you do not")
+            except:
+                print("not a number")
+            else:
     if stan=="fight":
         while True:
             cheese= player(fat_attack,9,cheese)
@@ -41,7 +58,7 @@ while True:
             print(f"player health {fat}")
             print(f"enemy health {cheese}")
             if cheese <= 0:
-                stan=stanley1("the machine is dead, the room with oil is open, the closet is still open, and the door ahead of you is open")   
+                stan=stanley1("the machine is dead, the room with oil is open, the closet is still open, and the door ahead of you is open type oil for the oil room")   
                 break                             
             elif fat<=0:
                 print("YOU DIED")
