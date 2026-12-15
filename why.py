@@ -82,8 +82,9 @@ while true==False:
                         print("You can not do anything with this robot until you have the crowbar. return to the other room")
                     elif flap=="return":
                         print("you return to the other room")
-                        stan=stan
-                        break
+                        if room=="new"
+                            stan=stanley1("the machine is dead, the room with oil is open, the closet is still open, and the door ahead of you is open. type oil for the oil room, closet for the closet")
+                            break
                 except:
                     print("not a number")
                 else:
